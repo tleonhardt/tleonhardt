@@ -10,8 +10,8 @@ Engineering leader and hands-on security software developer with 20+ years spann
 
 ## Selected repositories
 
-- **[practical_cryptography_engineering](https://github.com/tleonhardt/practical_cryptography_engineering)** — cryptography examples in C with libsodium and mbedTLS, and in Python with `cryptography` and PyNaCl
-- **[Python_Interface_Cpp](https://github.com/tleonhardt/Python_Interface_Cpp)** — calling C and C++ from Python with Cython, SWIG, CFFI, PyPy, and pybind11
+- **[practical_cryptography_engineering](https://github.com/tleonhardt/practical_cryptography_engineering)** — interoperable C and Python examples using OpenSSL EVP and PyCA `cryptography` for authenticated encryption, key establishment, and digital signatures, including post-quantum ML-KEM and ML-DSA
+- **[Python_Interface_Cpp](https://github.com/tleonhardt/Python_Interface_Cpp)** — a hands-on comparison of six ways to call C, C++, and Rust from Python, with exercises and Fibonacci benchmarks covering CFFI, Cython, SWIG, pybind11, nanobind, and PyO3
 - **[linux_lkm](https://github.com/tleonhardt/linux_lkm)** — Linux kernel programming with loadable kernel modules
 - **[sockets](https://github.com/tleonhardt/sockets)** — POSIX socket programming in C across UNIX and Internet domains, stream and datagram
 - **[python-changes](https://github.com/tleonhardt/python-changes)** — a JupyterLab notebook walking through the major new features in each Python release since 3.6
